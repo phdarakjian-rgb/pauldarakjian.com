@@ -741,7 +741,7 @@ article .prose:has(+ .article-tools) { margin-bottom: 4rem; }
 .page-head.has-bg::after { background: rgba(255, 255, 255, 0.55); }
 .page-head.has-bg p { color: var(--navy); }
 .bg-research::before { background-image: url("../img/header-research-port.jpg"); }
-.bg-essays::before   { background-image: url("../img/header-essays-temple.jpg"); background-position: center 55%; }
+.bg-essays::before   { background-image: url("../img/header-essays-surf.jpg"); background-position: center 55%; }
 .bg-projects::before { background-image: url("../img/header-projects-workshop.jpg"); background-position: center 50%; }
 
 .page-head h1 { margin-top: 0; }
