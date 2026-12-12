@@ -664,3 +664,21 @@ article .prose:has(+ .article-tools) { margin-bottom: 4rem; }
   .card-body { margin-top: 1.5rem; }
 }
 .site-home { margin-left: 0; padding-left: 0; border-left: 0; }
+
+/* ---------- Hero photo + listing thumbnails -------------------------------- */
+
+.hero { margin: 2.75rem 0 0; }
+.hero img { width: 100%; height: auto; aspect-ratio: 1080 / 702; object-fit: cover; border: 1px solid var(--rule); }
+.hero figcaption { font-size: 0.75rem; color: var(--muted); padding-top: 0.6rem; }
+
+.entry.has-thumb .entry-main { grid-column: 6 / span 4; }
+.entry.has-thumb .entry-thumb { grid-column: 10 / span 3; aspect-ratio: 4 / 3; align-self: start; margin-top: 0.3rem; }
+.entry-thumb img { object-position: 50% 30%; }
+
+@media (max-width: 900px) {
+  .entry.has-thumb .entry-main { grid-column: 4 / -1; }
+  .entry.has-thumb .entry-thumb { grid-column: 4 / -1; margin-top: 1rem; max-width: 22rem; }
+}
+@media (max-width: 600px) {
+  .entry.has-thumb .entry-main, .entry.has-thumb .entry-thumb { grid-column: 1 / -1; }
+}

@@ -69,7 +69,7 @@
 
   /* Listings: grouped by section + category, newest first */
   function entryHTML(p) {
-    return '<li class="entry">' +
+    return '<li class="entry' + (p.cover ? ' has-thumb' : '') + '">' +
       '<div class="entry-date">' + esc(fmtDate(p.date, true)) + '</div>' +
       '<div class="entry-main">' +
         '<h4 class="entry-title"><a ' + linkAttrs(p) + '>' + esc(p.title) + '</a></h4>' +
@@ -77,6 +77,7 @@
         (p.dek ? '<p class="entry-dek">' + esc(p.dek) + '</p>' : '') +
         (p.pdf ? '<a class="pdf-link" ' + linkAttrs(p) + '>Download PDF' + (p.pages ? ' &middot; ' + p.pages + ' pages' : '') + '</a>' : '') +
       '</div>' +
+      (p.cover ? '<a class="entry-thumb cover" ' + linkAttrs(p) + ' tabindex="-1" aria-hidden="true"><img src="' + esc(url(p.cover)) + '" alt=""></a>' : '') +
     '</li>';
   }
 
