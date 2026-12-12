@@ -697,3 +697,21 @@ article .prose:has(+ .article-tools) { margin-bottom: 4rem; }
   .recent-list .entry-date, .recent-list .entry.has-thumb .entry-main,
   .recent-list .entry-main, .recent-list .entry.has-thumb .entry-thumb { grid-column: 1 / -1; }
 }
+
+/* Keep the cover photo beside the text at every width */
+@media (max-width: 900px) {
+  .entry.has-thumb .entry-date,
+  .recent-list .entry.has-thumb .entry-date { grid-column: 1 / -1; padding-top: 0; margin-bottom: 0.4rem; }
+  .entry.has-thumb .entry-main,
+  .recent-list .entry.has-thumb .entry-main { grid-column: 1 / span 8; }
+  .entry.has-thumb .entry-thumb,
+  .recent-list .entry.has-thumb .entry-thumb { grid-column: 9 / -1; margin-top: 0.3rem; max-width: none; }
+}
+@media (max-width: 600px) {
+  .entry.has-thumb .entry-main,
+  .recent-list .entry.has-thumb .entry-main { grid-column: 1 / span 7; }
+  .entry.has-thumb .entry-thumb,
+  .recent-list .entry.has-thumb .entry-thumb { grid-column: 8 / -1; }
+  .entry.has-thumb .entry-title { font-size: 1.25rem; }
+  .entry.has-thumb .entry-dek { font-size: 0.9rem; }
+}
