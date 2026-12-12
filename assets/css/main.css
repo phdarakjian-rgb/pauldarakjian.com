@@ -743,3 +743,5 @@ article .prose:has(+ .article-tools) { margin-bottom: 4rem; }
 .bg-research::before { background-image: url("../img/header-research-port.jpg"); }
 .bg-essays::before   { background-image: url("../img/header-essays-temple.jpg"); background-position: center 55%; }
 .bg-projects::before { background-image: url("../img/header-projects-workshop.jpg"); background-position: center 50%; }
+
+.page-head h1 { margin-top: 0; }
