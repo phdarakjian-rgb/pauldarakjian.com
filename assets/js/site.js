@@ -145,19 +145,19 @@
     })).sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); }).slice(0, limit);
 
     if (!feed.length) { el.innerHTML = '<p class="empty-note">Nothing posted yet.</p>'; return; }
-    el.innerHTML = feed.map(function (f) {
-      return '<article class="card' + (f.cover ? '' : ' no-cover') + '">' +
-        (f.cover ? '<a class="card-cover cover" ' + linkAttrs(f) + ' tabindex="-1" aria-hidden="true"><img src="' + esc(url(f.cover)) + '" alt=""></a>' : '') +
-        '<div class="card-body">' +
+    el.innerHTML = '<ul class="listing listing-open recent-list">' + feed.map(function (f) {
+      return '<li class="entry' + (f.cover ? ' has-thumb' : '') + '">' +
+        '<div class="entry-date">' + esc(fmtDate(f.date, true)) + '</div>' +
+        '<div class="entry-main">' +
           '<span class="kicker">' + esc(f.label) + '</span>' +
-          '<h3 class="card-title"><a ' + linkAttrs(f) + '>' + esc(f.title) + '</a></h3>' +
-          (f.subtitle ? '<p class="card-sub">' + esc(f.subtitle) + '</p>' : '') +
-          (f.dek ? '<p class="card-dek">' + esc(f.dek) + '</p>' : '') +
-          '<div class="byline"><span>Paul Darakjian</span><span>' + esc(fmtDate(f.date)) + '</span></div>' +
-          (f.pdf ? '<a class="read-link" ' + linkAttrs(f) + '>Download PDF' + (f.pages ? ' &middot; ' + f.pages + ' pages' : '') + '</a>' : '') +
+          '<h3 class="entry-title entry-title-kicked"><a ' + linkAttrs(f) + '>' + esc(f.title) + '</a></h3>' +
+          (f.subtitle ? '<p class="entry-sub">' + esc(f.subtitle) + '</p>' : '') +
+          (f.dek ? '<p class="entry-dek">' + esc(f.dek) + '</p>' : '') +
+          (f.pdf ? '<a class="pdf-link" ' + linkAttrs(f) + '>Download PDF' + (f.pages ? ' &middot; ' + f.pages + ' pages' : '') + '</a>' : '') +
         '</div>' +
-      '</article>';
-    }).join("");
+        (f.cover ? '<a class="entry-thumb cover" ' + linkAttrs(f) + ' tabindex="-1" aria-hidden="true"><img src="' + esc(url(f.cover)) + '" alt=""></a>' : '') +
+      '</li>';
+    }).join("") + '</ul>';
   });
 
   wireCovers(document);
