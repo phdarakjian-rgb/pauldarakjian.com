@@ -13,6 +13,18 @@
 */
 window.PUBLICATIONS = [
   {
+    title: "Lebanon: Eight Decades of Economic and Political Transformation",
+    subtitle: "Power, Capital, War, and the Political Economy of a Nation, 1943\u20132026",
+    dek: "How Lebanon went from a liberal commercial economy at independence to the financial collapse of 2019, and what has followed: the war years, reconstruction finance, the banks and the central bank, Hezbollah's influence, and how Lebanese society has adapted.",
+    section: "research",
+    category: "Political Economy",
+    date: "2026-12-12",
+    href: "assets/pdf/Darakjian-Lebanon-Eight-Decades.pdf",
+    pdf: true,
+    pages: 167,
+    cover: "assets/img/lebanon-eight-decades-cover.jpg"
+  },
+  {
     title: "From Silicon Valley to the Factory Floor",
     subtitle: "Can startups rebuild America's industrial edge?",
     dek: "Where America's new industrial startups are succeeding, what lets them grow, and a four-question test (buyer, price, capability, quantity) for deciding where America should build, where government should buy, and where it should trade.",
