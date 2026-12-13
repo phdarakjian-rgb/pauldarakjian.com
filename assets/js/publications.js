@@ -15,7 +15,7 @@ window.PUBLICATIONS = [
   {
     title: "Lebanon: Eight Decades of Economic and Political Transformation",
     subtitle: "Power, Capital, War, and the Political Economy of a Nation, 1943\u20132026",
-    dek: "How Lebanon went from a liberal commercial economy at independence to the financial collapse of 2019, and what has followed: the war years, reconstruction finance, the banks and the central bank, Hezbollah's influence, and how Lebanese society has adapted.",
+    dek: "An attempt to create the most comprehensive account of how Lebanon went from a liberal commercial economy at independence to the financial collapse of 2019, and what has followed: the war years, reconstruction finance, the banks and the central bank, Hezbollah's influence, and how Lebanese society has adapted.",
     section: "research",
     category: "Political Economy",
     date: "2026-12-12",
