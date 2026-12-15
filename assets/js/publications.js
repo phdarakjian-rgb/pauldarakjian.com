@@ -18,7 +18,7 @@ window.PUBLICATIONS = [
     dek: "A case for why knowing history, our own family's and humanity's, makes us better at thinking, planning and making decisions, and how it helps us imagine the future and spot what others missed.",
     section: "essays",
     category: "History",
-    date: "2026-12-14",
+    date: "2026-10",
     href: "assets/pdf/Darakjian-The-Inheritance-of-Human-Experience.pdf",
     pdf: true,
     pages: 3,
