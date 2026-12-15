@@ -13,6 +13,18 @@
 */
 window.PUBLICATIONS = [
   {
+    title: "The Inheritance of Human Experience",
+    subtitle: "The Practical and Philosophical Value of History",
+    dek: "A case for why knowing history, our own family's and humanity's, makes us better at thinking, planning and making decisions, and how it helps us imagine the future and spot what others missed.",
+    section: "essays",
+    category: "History",
+    date: "2026-12-14",
+    href: "assets/pdf/Darakjian-The-Inheritance-of-Human-Experience.pdf",
+    pdf: true,
+    pages: 3,
+    cover: "assets/img/inheritance-of-human-experience-cover.jpg"
+  },
+  {
     title: "Lebanon: Eight Decades of Economic and Political Transformation",
     subtitle: "Power, Capital, War, and the Political Economy of a Nation, 1943\u20132026",
     dek: "An attempt to create the most comprehensive account of how Lebanon went from a liberal commercial economy at independence to the financial collapse of 2019, and what has followed: the war years, reconstruction finance, the banks and the central bank, Hezbollah's influence, and how Lebanese society has adapted.",
