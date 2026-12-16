@@ -15,7 +15,7 @@ window.PUBLICATIONS = [
   {
     title: "Information and Execution",
     subtitle: "Turning Knowledge into Favorable Action",
-    dek: "Why having more information doesn't automatically make us better decision-makers, and a few habits that help: collecting dots from everywhere, knowing what success looks like, weighing the cost of waiting, judging decisions apart from their outcomes, and learning by doing.",
+    dek: "A quick look into how curiosity, creativity, and openness help us turn knowledge into action, navigate uncertainty, and become more effective decision-makers and problem solvers.",
     section: "essays",
     category: "Decision-Making",
     date: "2026-10",
