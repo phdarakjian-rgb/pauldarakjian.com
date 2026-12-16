@@ -13,6 +13,18 @@
 */
 window.PUBLICATIONS = [
   {
+    title: "Information and Execution",
+    subtitle: "Turning Knowledge into Favorable Action",
+    dek: "Why having more information doesn't automatically make us better decision-makers, and a few habits that help: collecting dots from everywhere, knowing what success looks like, weighing the cost of waiting, judging decisions apart from their outcomes, and learning by doing.",
+    section: "essays",
+    category: "Decision-Making",
+    date: "2026-10",
+    href: "assets/pdf/Darakjian-Information-and-Execution.pdf",
+    pdf: true,
+    pages: 4,
+    cover: "assets/img/information-and-execution-cover.jpg"
+  },
+  {
     title: "The Inheritance of Human Experience",
     subtitle: "The Practical and Philosophical Value of History",
     dek: "A case for why knowing history, our own family's and humanity's, makes us better at thinking, planning and making decisions, and how it helps us imagine the future and spot what others missed.",
