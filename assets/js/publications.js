@@ -15,7 +15,7 @@ window.PUBLICATIONS = [
   {
     title: "Information and Execution",
     subtitle: "Turning Knowledge into Favorable Action",
-    dek: "A look into why having more information doesn't necessarily make us better decision-makers, and how curiosity, creativity, and openness can help us navigate uncertainty, solve problems, and turn knowledge into action.",
+    dek: "A look into why having more information doesn't necessarily make us better decision-makers, and how curiosity, creativity, and openness can help us navigate uncertainty, solve problems, and turn knowledge into favorable action.",
     section: "essays",
     category: "Decision-Making",
     date: "2026-10",
