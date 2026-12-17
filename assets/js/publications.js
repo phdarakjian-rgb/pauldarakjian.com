@@ -45,7 +45,7 @@ window.PUBLICATIONS = [
     date: "2026-12-12",
     href: "assets/pdf/Darakjian-Lebanon-Eight-Decades.pdf",
     pdf: true,
-    pages: 167,
+    pages: 165,
     cover: "assets/img/lebanon-eight-decades-cover.jpg"
   },
   {
