@@ -87,14 +87,16 @@ window.PUBLICATIONS = [
   href         Optional link to a project page, PDF or outside site
 */
 window.PROJECTS = [
-  /* Strictly Business — hidden for now. Remove the comment markers to show it again.
   {
     title: "Strictly Business",
+    subtitle: "A Board Game About Business and Investing",
     type: "Board game",
-    start: "2024-09",
+    start: "2026-06",
     end: "2026-06",
-    dek: "A business strategy board game. I took it from the first idea through design and playtesting, worked with a manufacturer on production, and pitched it.",
-    href: ""
+    dek: "A board game I designed and produced to make business, investing and personal finance easier to learn. Players climb the corporate ladder, make investment decisions and handle business setbacks on the way to financial freedom.",
+    href: "assets/pdf/Darakjian-Strictly-Business.pdf",
+    pdf: true,
+    pages: 1,
+    cover: "assets/img/strictly-business-cover.jpg"
   }
-  */
 ];

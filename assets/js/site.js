@@ -75,7 +75,7 @@
         '<h4 class="entry-title"><a ' + linkAttrs(p) + '>' + esc(p.title) + '</a></h4>' +
         (p.subtitle ? '<p class="entry-sub">' + esc(p.subtitle) + '</p>' : '') +
         (p.dek ? '<p class="entry-dek">' + esc(p.dek) + '</p>' : '') +
-        (p.pdf ? '<a class="pdf-link" ' + linkAttrs(p) + '>Download PDF' + (p.pages ? ' &middot; ' + p.pages + ' pages' : '') + '</a>' : '') +
+        (p.pdf ? '<a class="pdf-link" ' + linkAttrs(p) + '>Download PDF' + (p.pages ? ' &middot; ' + p.pages + (p.pages === 1 ? ' page' : ' pages') : '') + '</a>' : '') +
       '</div>' +
       (p.cover ? '<a class="entry-thumb cover" ' + linkAttrs(p) + ' tabindex="-1" aria-hidden="true"><img src="' + esc(url(p.cover)) + '" alt=""></a>' : '') +
     '</li>';
@@ -119,16 +119,19 @@
       el.innerHTML = '<p class="empty-note">' + esc(el.getAttribute("data-empty") || "Projects will be listed here.") + '</p>';
       return;
     }
-    el.innerHTML = '<ul class="listing listing-open">' + PROJECTS.map(function (p) {
-      var when = fmtDate(p.start, true) + (p.end === p.start ? "" : "\u2013" + (p.end ? fmtDate(p.end, true) : "Present"));
-      var title = p.href ? '<a href="' + esc(url(p.href)) + '">' + esc(p.title) + '</a>' : esc(p.title);
-      return '<li class="entry">' +
+    el.innerHTML = '<ul class="listing listing-open recent-list">' + PROJECTS.map(function (p) {
+      var when = fmtDate(p.start, true) + (!p.end || p.end === p.start ? (p.end ? "" : "\u2013Present") : "\u2013" + fmtDate(p.end, true));
+      var title = p.href ? '<a ' + linkAttrs(p) + '>' + esc(p.title) + '</a>' : esc(p.title);
+      return '<li class="entry' + (p.cover ? ' has-thumb' : '') + '">' +
         '<div class="entry-date">' + esc(when) + '</div>' +
         '<div class="entry-main">' +
           '<span class="kicker">' + esc(p.type) + '</span>' +
-          '<h4 class="entry-title entry-title-kicked">' + title + '</h4>' +
+          '<h3 class="entry-title entry-title-kicked">' + title + '</h3>' +
+          (p.subtitle ? '<p class="entry-sub">' + esc(p.subtitle) + '</p>' : '') +
           (p.dek ? '<p class="entry-dek">' + esc(p.dek) + '</p>' : '') +
+          (p.pdf ? '<a class="pdf-link" ' + linkAttrs(p) + '>Download PDF' + (p.pages ? ' &middot; ' + p.pages + (p.pages === 1 ? ' page' : ' pages') : '') + '</a>' : '') +
         '</div>' +
+        (p.cover ? '<a class="entry-thumb cover" ' + linkAttrs(p) + ' tabindex="-1" aria-hidden="true"><img src="' + esc(url(p.cover)) + '" alt=""></a>' : '') +
       '</li>';
     }).join("") + '</ul>';
   });
@@ -141,7 +144,8 @@
                title: p.title, subtitle: p.subtitle, dek: p.dek, href: p.href, pdf: p.pdf, pages: p.pages, cover: p.cover };
     }).concat(PROJECTS.map(function (p) {
       return { date: p.end || p.start, label: "Project \u00b7 " + p.type,
-               title: p.title, dek: p.dek, href: p.href || "projects.html", cover: p.cover };
+               title: p.title, subtitle: p.subtitle, dek: p.dek, href: p.href || "projects.html",
+               pdf: p.pdf, pages: p.pages, cover: p.cover };
     })).sort(function (a, b) { return String(b.date).localeCompare(String(a.date)); }).slice(0, limit);
 
     if (!feed.length) { el.innerHTML = '<p class="empty-note">Nothing posted yet.</p>'; return; }
@@ -153,7 +157,7 @@
           '<h3 class="entry-title entry-title-kicked"><a ' + linkAttrs(f) + '>' + esc(f.title) + '</a></h3>' +
           (f.subtitle ? '<p class="entry-sub">' + esc(f.subtitle) + '</p>' : '') +
           (f.dek ? '<p class="entry-dek">' + esc(f.dek) + '</p>' : '') +
-          (f.pdf ? '<a class="pdf-link" ' + linkAttrs(f) + '>Download PDF' + (f.pages ? ' &middot; ' + f.pages + ' pages' : '') + '</a>' : '') +
+          (f.pdf ? '<a class="pdf-link" ' + linkAttrs(f) + '>Download PDF' + (f.pages ? ' &middot; ' + f.pages + (f.pages === 1 ? ' page' : ' pages') : '') + '</a>' : '') +
         '</div>' +
         (f.cover ? '<a class="entry-thumb cover" ' + linkAttrs(f) + ' tabindex="-1" aria-hidden="true"><img src="' + esc(url(f.cover)) + '" alt=""></a>' : '') +
       '</li>';
