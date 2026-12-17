@@ -93,7 +93,7 @@ window.PROJECTS = [
     type: "Board game",
     start: "2026-06",
     end: "2026-06",
-    dek: "A board game I designed and produced to make business, investing and personal finance easier to learn. Players climb the corporate ladder, make investment decisions and handle business setbacks on the way to financial freedom.",
+    dek: "A board game I designed and produced to make business, investing and personal finance easier to learn. The goal is for people to practice trade-offs, planning, capital allocation, competition, and have fun.",
     href: "assets/pdf/Darakjian-Strictly-Business.pdf",
     pdf: true,
     pages: 1,
