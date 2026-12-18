@@ -13,6 +13,18 @@
 */
 window.PUBLICATIONS = [
   {
+    title: "The Infrastructure of the Digital Age",
+    subtitle: "Building for a Future We Cannot Fully Predict",
+    dek: "What data centers are, why we are building so many, and what the investment means for the economy, local communities, electricity and water, and America's position against the rest of the world.",
+    section: "research",
+    category: "Technology & Infrastructure",
+    date: "2026-11",
+    href: "assets/pdf/Darakjian-Infrastructure-of-the-Digital-Age.pdf",
+    pdf: true,
+    pages: 12,
+    cover: "assets/img/infrastructure-digital-age-cover.jpg"
+  },
+  {
     title: "Information and Execution",
     subtitle: "Turning Knowledge into Favorable Action",
     dek: "A look into why having more information doesn't necessarily make us better decision-makers, and how curiosity, creativity, and openness can help us navigate uncertainty, solve problems, and turn knowledge into favorable action.",
